@@ -1,0 +1,19 @@
+
+# Environment variables and secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+
+# Database backups
+backups/
+*.dump
+
+# Benchmark outputs
+benchmarks_out/
