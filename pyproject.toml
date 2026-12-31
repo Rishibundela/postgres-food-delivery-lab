@@ -1,0 +1,31 @@
+[project]
+name = "pg-lab"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Ramanuj Bundela", email = "ramanujbundela@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "asyncpg>=0.32.0",
+    "faker>=40.83.0",
+    "psycopg-pool>=3.3.4",
+    "psycopg[binary]>=3.3.11",
+    "pydantic-settings>=2.16.4",
+    "rich>=15.0.0",
+    "sqlalchemy>=2.1.10",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+pg-lab = "pg_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.11.25,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
